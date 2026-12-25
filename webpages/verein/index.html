@@ -175,9 +175,28 @@ footer{
     font-size:0.95rem;
 }
 
-footer a{
+.partner{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:20px 40px;
+}
+
+.partner a{
     color:white;
-    text-decoration:underline;
+}
+
+.partner img{
+    display:block;
+    margin:auto;
+    max-width:100%;
+}
+
+.partner .heller-grund{
+    background:white;
+    padding:8px 16px;
+    border-radius:10px;
 }
 
 .badge{
@@ -946,11 +965,17 @@ window.addEventListener("DOMContentLoaded", () => { loadCalendar(); loadNews(); 
     — Gemeinnützig, selbstlos
     und ehrenamtlich organisiert.
 
-    <p>
-        Unsere Partner:
-        <a href="https://publish-lohr.com/">Lohr-Verlag</a> ·
-        <a href="https://miteinandersein.net/">Miteinandersein</a>
-    </p>
+    <p>Unsere Partner:</p>
+
+    <div class="partner">
+        <a href="https://publish-lohr.com/">
+            <img src="/img/lohr-verlag.png" alt="" width="150" height="100" loading="lazy">
+            Lohr-Verlag
+        </a>
+        <a class="heller-grund" href="https://miteinandersein.net/">
+            <img src="/img/miteinandersein-png-klein.webp" alt="Miteinandersein" width="270" height="38" loading="lazy">
+        </a>
+    </div>
 
 </footer>
 

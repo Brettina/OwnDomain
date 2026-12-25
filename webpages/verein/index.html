@@ -35,9 +35,13 @@ header{
     text-align:center;
 }
 
+.logo{
+    display:block;
+    margin:-60px auto 16px;
+}
+
 header h1{
     margin:0;
-    margin-top:-60px;
     font-size:4rem;
     letter-spacing:-2px;
 }
@@ -169,6 +173,11 @@ footer{
     padding:40px 20px;
     text-align:center;
     font-size:0.95rem;
+}
+
+footer a{
+    color:white;
+    text-decoration:underline;
 }
 
 .badge{
@@ -416,6 +425,8 @@ window.addEventListener("DOMContentLoaded", () => { loadCalendar(); loadNews(); 
 <body>
 
 <header>
+
+    <img class="logo" src="/img/freisassen-klein.webp" alt="Logo Freisassen e.V." width="109" height="128">
 
     <h1>Freisassen e.V.</h1>
 
@@ -864,7 +875,7 @@ window.addEventListener("DOMContentLoaded", () => { loadCalendar(); loadNews(); 
     <div class="card">
       <h3>Verantwortlicher</h3>
       <p class="small">
-        Freisassen e.V. i. G.<br>
+        Freisassen e.V.<br>
         Thalheimer Str. 14, 09387 Jahnsdorf<br>
                         Maximilian Gaboury (1. Vorsitzender)<br>
                 Bettina Lohr (stellv. Vorsitzende)<br>
@@ -931,9 +942,15 @@ window.addEventListener("DOMContentLoaded", () => { loadCalendar(); loadNews(); 
 
 <footer>
 
-    © 2026 Freisassen e.V. i. G.
+    © 2026 Freisassen e.V.
     — Gemeinnützig, selbstlos
     und ehrenamtlich organisiert.
+
+    <p>
+        Unsere Partner:
+        <a href="https://publish-lohr.com/">Lohr-Verlag</a> ·
+        <a href="https://miteinandersein.net/">Miteinandersein</a>
+    </p>
 
 </footer>
 

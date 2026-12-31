@@ -189,6 +189,42 @@ p{ margin: 0 0 10px; color: var(--muted); }
 }
 .card p{ margin: 0; }
 
+/* Kontaktformulare */
+.form{
+  display: grid;
+  gap: 14px;
+  max-width: 640px;
+  margin-top: 14px;
+}
+.field{
+  display: grid;
+  gap: 6px;
+}
+.field label{ font-weight: 600; }
+.field input:not([type="checkbox"]), .field select, .field textarea{
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+.field textarea{ resize: vertical; }
+.field.checkbox{
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  align-items: start;
+}
+.field.checkbox input{ margin-top: 5px; }
+.field.checkbox label{ font-weight: 400; }
+.form .button{
+  justify-self: start;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.form p{ margin: 0; }
+
 .note-block{
   margin-top: 18px;
   padding: 16px;

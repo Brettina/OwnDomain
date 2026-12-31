@@ -10,10 +10,7 @@
 
 ## Profile
 
-- [Engineer](https://publish-lohr.com/webpages/engineer/): Profil als Softwareentwicklerin
 - [Expert](https://publish-lohr.com/webpages/expert/): Fachliches Profil
-- [Social worker](https://publish-lohr.com/webpages/social-worker/): Profil im sozialen Bereich
-- [Hipster](https://publish-lohr.com/webpages/hipster/): Kreatives/persönliches Profil
 
 ## Weiteres
 

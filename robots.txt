@@ -4,4 +4,4 @@ Disallow: /webpages/iso/
 Disallow: /webpages/test/
 Disallow: /webpages/test2/
 
-Sitemap: https://weichware-lohr.de/sitemap.xml
+Sitemap: https://publish-lohr.com/sitemap.xml

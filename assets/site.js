@@ -761,8 +761,10 @@ async function initPageFromJSON() {
 
   // scope note
   const scope = document.querySelector("[data-scope]");
-  scope.innerHTML = "";
-  (page.scopeNote || []).forEach(line => scope.appendChild(el("p", { class: "fineprint", text: line })));
+  if (scope) {
+    scope.innerHTML = "";
+    (page.scopeNote || []).forEach(line => scope.appendChild(el("p", { class: "fineprint", text: line })));
+  }
 
   // services/store/timeline
    const productsData = await getProductsContent().catch(() => null);

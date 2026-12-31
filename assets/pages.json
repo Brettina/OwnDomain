@@ -64,9 +64,6 @@
     "ISO/IEC 27001",
     "Audits zur Informationssicherheit"
   ],
-  "scopeNote": [
-    "Die Inhalte sind keine Rechtsberatung. Wenden Sie sich bei rechtlichen Fragen bitte an eine Anwaltskanzlei."
-  ],
   "services": [
     {
       "group": "Informationssicherheit",
@@ -78,6 +75,10 @@
         {
           "name": "Risiken und Vorgaben im Griff",
           "desc": "Praxistaugliche Risikoverzeichnisse, Dokumentation im nötigen Umfang und ein geregelter Umgang mit Änderungen."
+        },
+        {
+          "name": "Anpassung an die Unternehmensform",
+          "desc": "Ich achte darauf, keine Papiertiger zu entwickeln, sondern ein ISMS (Informationssicherheits-Managementsystem), das sich wirklich in das Unternehmen integriert. So schaffen wir es auch durch das Überwachungsaudit."
         }
       ]
     }
@@ -85,9 +86,9 @@
   "hideStore": true,
   "timeline": [
     {
-      "year": "2025",
-      "title": "Ablauf für Auditnachweise",
-      "desc": "Eine wiederverwendbare Struktur zum Sammeln von Nachweisen aufgebaut, mit klaren Zuständigkeiten und nachvollziehbarer Herkunft."
+      "year": "2026",
+      "title": "Zertifizierung von HW nach ISO 27001",
+      "desc": "Erfolgreich durchgeführt und beim ersten Mal bestanden. Das ISMS dafür habe ich selbst aufgebaut und an den Unternehmenskontext angepasst."
     }
   ],
   "contactTopicOptions": [

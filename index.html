@@ -25,6 +25,21 @@
       flex-wrap: wrap;
     }
 
+    .cal-cells {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .cal-cells button {
+      padding: 10px 8px;
+      text-align: left;
+      color: inherit;
+    }
+    @media (max-width: 650px) {
+      .cal-cells { gap: 3px; }
+      .cal-cells button { padding: 4px; }
+      .cal-today-label { display: none; }
+    }
   </style>
 </head>
 
@@ -316,7 +331,7 @@ const res = await fetch("/assets/calendar/calendar-index.json");
     // weekday header (Mon..Sun)
     const header = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
     let html = `
-      <div style="display:grid; grid-template-columns:repeat(7,1fr); gap:6px;">
+      <div class="cal-cells">
         ${header.map(h => `<div class="fineprint" style="text-align:center; opacity:.8;">${h}</div>`).join("")}
     `;
 
@@ -341,21 +356,19 @@ const res = await fetch("/assets/calendar/calendar-index.json");
         <button type="button"
           data-date="${key}"
           style="
-            padding:10px 8px;
             border-radius:12px;
-            border:1px solid currentColor;
+            border:${isToday ? 2 : 1}px solid currentColor;
             background:transparent;
             cursor:pointer;
             opacity:${has ? 1 : 0.65};
             position:relative;
-            text-align:left;
             min-height:44px;
           "
           aria-label="${key}${has ? " (Termine vorhanden)" : ""}"
         >
           <div style="display:flex; justify-content:space-between; align-items:baseline;">
             <strong>${day}</strong>
-            ${isToday ? `<span class="fineprint">heute</span>` : ``}
+            ${isToday ? `<span class="fineprint cal-today-label">heute</span>` : ``}
           </div>
           ${has ? `<div style="position:absolute; right:10px; bottom:10px; width:8px; height:8px; border-radius:999px; border:1px solid currentColor;"></div>` : ``}
         </button>

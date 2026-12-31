@@ -19,7 +19,7 @@
       display: grid;
       gap: 12px;
       margin-top: 12px;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
     @media (min-width: 800px) {
       .facet-grid {
@@ -48,6 +48,16 @@
     }
     .badge-card h3 {
       margin: 0 0 6px;
+    }
+    @media (max-width: 480px) {
+      .badge-card {
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .badge-card img {
+        width: 72px;
+        height: 72px;
+      }
     }
   </style>
 </head>

@@ -59,6 +59,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   padding: 28px 0 50px;
 }
 
+.site-footer{
+  width: min(var(--max), calc(100% - 2*var(--gap)));
+  margin: 0 auto;
+}
+
 .site-header{
   position: sticky;
   top: 0;

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Leistungen — Weichware Lohr</title>
 
-  <meta name="description" content="Leistungen nach Fachgebiet — inkl. Webshop." />
+  <meta name="description" content="Leistungen: Consulting und ISO 27001." />
   <link rel="stylesheet" href="/assets/styles.css" />
   <link rel="icon" href="/img/webicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="/img/webicon.png" />
@@ -27,7 +27,7 @@
     }
     @media (min-width: 800px) {
       .facet-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
       }
     }
     .facet-card {
@@ -42,6 +42,17 @@
     .facet-card p {
       margin: 0;
     }
+    .badge-card {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    .badge-card img {
+      flex: none;
+    }
+    .badge-card h3 {
+      margin: 0 0 6px;
+    }
   </style>
 </head>
 
@@ -53,11 +64,7 @@
     <nav class="nav" aria-label="Hauptnavigation">
       <a class="brand" href="/">Bettina Lohr, M Sc.</a>
       <ul class="nav-list">
-        <li><a href="/webpages/about/">Über mich</a></li>
-        <li><a href="/webpages/projects/">Projekte</a></li>
         <li><a href="/webpages/leistungen/">Leistungen</a></li>
-        <li><a href="/webpages/blog/">Blog</a></li>
-        <li><a href="/webpages/webshop/">Webshop</a></li>
         <li><a href="/regulation/imprint/">Impressum</a></li>
       </ul>
     </nav>
@@ -71,34 +78,57 @@
       </p>
 
       <div class="facet-grid" aria-label="Fachgebiete">
-        <a class="card facet-card" href="/webpages/engineer/">
-          <h3>Engineer</h3>
-          <p class="fineprint">Software, Python, Simulation, Datenbanken.</p>
-        </a>
-
         <a class="card facet-card" href="/webpages/consulting/">
           <h3>Consulting</h3>
           <p class="fineprint">Projektmanagement, Ops, Backoffice.</p>
         </a>
 
         <a class="card facet-card" href="/webpages/expert/">
-          <h3>Expert</h3>
-          <p class="fineprint">Analyse, Interviews, Audits.</p>
+          <h3>Expert: ISO 27001</h3>
+          <p class="fineprint">Informationssicherheit: Audits, Vorbereitung und Umsetzung.</p>
         </a>
 
-        <a class="card facet-card" href="/webpages/hipster/">
-          <h3>Hipster</h3>
-          <p class="fineprint">Prototypen, Textiles, OSH.</p>
-        </a>
-
-        <a class="card facet-card" href="/webpages/social-worker/">
-          <h3>Social worker</h3>
-          <p class="fineprint">Coaching und reflexive Unterstützungsarbeit.</p>
-        </a>
       </div>
     </header>
 
    
+
+    <section class="section" aria-labelledby="zertifikate">
+      <h2 id="zertifikate">Zertifikate ISO/IEC 27001</h2>
+      <p>
+        ISO/IEC 27001 ist die internationale Norm für Informationssicherheit.
+        Sie legt fest, wie eine Organisation ihre Informationen systematisch schützt,
+        und zwar mit einem Informationssicherheits-Managementsystem (ISMS).
+      </p>
+
+      <div class="facet-grid">
+        <article class="card badge-card">
+          <img src="/img/iso-27001-lead-auditor.png" alt="Badge: PECB ISO/IEC 27001 Lead Auditor" width="120" height="120" />
+          <div>
+            <h3>Lead Auditor</h3>
+            <p class="fineprint">
+              Prüfen: Ich kann ein ISMS nach ISO/IEC 27001 auditieren
+              und dabei ein Auditteam leiten.
+            </p>
+            <a href="https://www.credly.com/badges/f03eba0e-9280-4280-ac92-184b9fdb2175/public_url" target="_blank" rel="noopener">Nachweis bei Credly</a>
+          </div>
+        </article>
+
+        <article class="card badge-card">
+          <img src="/img/iso-27001-lead-implementer.png" alt="Badge: PECB ISO/IEC 27001 Lead Implementer" width="120" height="120" />
+          <div>
+            <h3>Lead Implementer</h3>
+            <p class="fineprint">
+              Umsetzen: Ich kann ein ISMS nach ISO/IEC 27001 planen, einführen,
+              überwachen und dauerhaft betreiben.
+            </p>
+            <a href="https://www.credly.com/badges/3a961c46-1003-49be-b9d5-96e20ae1d270/public_url" target="_blank" rel="noopener">Nachweis bei Credly</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="fineprint">Beide Zertifikate wurden von PECB ausgestellt, einer Zertifizierungsstelle für Personen.</p>
+    </section>
 
     <!-- Kontakt (keep: useful for orders + inquiries) -->
     <section class="section" aria-labelledby="contact">
@@ -115,11 +145,8 @@
   <label for="fachgebiet">Fachgebiet</label>
   <select id="fachgebiet" name="fachgebiet" required>
     <option value="">Bitte wählen…</option>
-    <option value="Engineer">Engineer</option>
     <option value="Consulting">Consulting</option>
-    <option value="Expert">Expert</option>
-    <option value="Hipster">Hipster</option>
-    <option value="Social worker">Social worker</option>
+    <option value="Expert ISO 27001">Expert: ISO 27001</option>
     <option value="Anderes">Anderes</option>
   </select>
 </div>
@@ -151,7 +178,7 @@
             name="message"
             rows="6"
             required
-            placeholder="Worum geht’s? Wenn es Merch ist: Artikel + Menge/Variante + Abholort-Land/Region + Wunschdatum."
+            placeholder="Worum geht’s?"
           ></textarea>
         </div>
 
@@ -203,7 +230,6 @@ if (emailLink) {
       const topics = [
         { value: "Allgemein", label: "Allgemein" },
         { value: "Leistungen / Zusammenarbeit", label: "Leistungen / Zusammenarbeit" },
-        { value: "Webshop / Merch", label: "Webshop / Merch" },
         { value: "Projekt / Anfrage", label: "Projekt / Anfrage" }
       ];
 

@@ -359,49 +359,47 @@
 }
 ,
 "expert": {
-  "title": "Expert",
-  "lead": "Political analyses and interviews, justice-adjacent institutional knowledge, and information security auditing — method-first, evidence-forward.",
-  "pills": ["Political analysis", "Interviews", "Justice admin", "InfoSec auditing", "Methodology"],
-
-  "scopeNote": [
-    "Nothing here is legal advice. If you need legal counsel, consult a licensed attorney.",
-    "Analyses reflect methodological assessment and may be updated as new information becomes available."
+  "title": "Expert: ISO 27001",
+  "lead": "Information security auditing, method-first and evidence-forward.",
+  "pills": [
+    "ISO/IEC 27001",
+    "InfoSec auditing"
   ],
-
+  "scopeNote": [
+    "Nothing here is legal advice. If you need legal counsel, consult a licensed attorney."
+  ],
   "services": [
     {
-      "group": "Political analysis & interviews",
+      "group": "Information security",
       "items": [
-        { "name": "Political analysis (briefs)", "desc": "Structured briefs: actors, incentives, constraints, scenario space, and uncertainty notes." },
-        { "name": "Interviews & synthesis", "desc": "Interview prep, question design, and synthesis that separates claims from evidence." },
-        { "name": "Methodology review", "desc": "Make reasoning legible: sources, assumptions, and what would falsify the conclusion." }
-      ]
-    },
-    {
-      "group": "Institutional & security work",
-      "items": [
-        { "name": "Justice-adjacent process analysis", "desc": "Process mapping, role boundaries, and documentation around institutional workflows." },
-        { "name": "Information security & auditing", "desc": "Audit preparation, control mapping, evidence collection structure, and remediation planning." },
-        { "name": "Risk & compliance hygiene", "desc": "Practical risk registers, minimal viable documentation, and change-control discipline." }
+        {
+          "name": "Information security & auditing",
+          "desc": "Audit preparation, control mapping, evidence collection structure, and remediation planning."
+        },
+        {
+          "name": "Risk & compliance hygiene",
+          "desc": "Practical risk registers, minimal viable documentation, and change-control discipline."
+        }
       ]
     }
   ],
-
   "hideStore": true,
-
   "timeline": [
-    { "year": "2025", "title": "Audit evidence workflow", "desc": "Built a repeatable evidence collection structure with clear ownership and traceability." },
-    { "year": "2024", "title": "Analysis format standardized", "desc": "Improved readability and falsifiability via structured briefs and uncertainty sections." },
-    { "year": "2023", "title": "Interview & synthesis practice", "desc": "Refined process for question design and separating claims, context, and evidence." }
+    {
+      "year": "2025",
+      "title": "Audit evidence workflow",
+      "desc": "Built a repeatable evidence collection structure with clear ownership and traceability."
+    }
   ],
-
   "contactTopicOptions": [
-    ["analysis", "Political analysis / brief"],
-    ["interview", "Interview / prep / synthesis"],
-    ["justice", "Justice-adjacent process work"],
-    ["infosec", "InfoSec / audit support"],
-    ["method", "Methodology / review"],
-    ["other", "Other"]
+    [
+      "infosec",
+      "InfoSec / audit support"
+    ],
+    [
+      "other",
+      "Other"
+    ]
   ]
 }
 

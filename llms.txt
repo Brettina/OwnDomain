@@ -1,28 +1,25 @@
-# Bettina Lohr, M. Sc — Weichware Lohr
+# Bettina Lohr, M. Sc. (Weichware Lohr)
 
-> Software, Prototypen, Textiles, Gamedesign. Freiberufliche Angebote von Bettina Lohr in den Bereichen Softwareentwicklung, Gamedesign und Sicherheitsmanagement (ISO 27001).
+> Bettina Lohr war von März 2025 bis Mitte 2026 Freiberuflerin. Seitdem geht ihre Tätigkeit im Lohr-Verlag auf (https://publish-lohr.com/). Über Nachrichten freut sie sich trotzdem. Schwerpunkte dieser Website: ISO 27001 und Gamedesign.
 
 ## Leistungen
 
-- [Leistungen](https://publish-lohr.com/webpages/leistungen/): Überblick über alle angebotenen Dienstleistungen
-- [Projekte](https://publish-lohr.com/webpages/projects/): Auswahl bisheriger Projekte
-- [Webshop](https://publish-lohr.com/webpages/webshop/): Angebotene Produkte
+- [Übersicht und Kontaktformular](https://weichware-lohr.de/webpages/leistungen/): Gamedesign, ISO 27001 und Zertifikate
+- [ISO 27001](https://weichware-lohr.de/webpages/expert/): Audits vorbereiten, Risiken und Nachweise ordnen, ein Informationssicherheits-Managementsystem (ISMS) an das Unternehmen anpassen
+- [Gamedesign](https://weichware-lohr.de/webpages/gamedesign/): Spielkonzepte, spielbare Prototypen und spielerische Elemente für Inhalte
 
-## Profile
+## Qualifikation
 
-- [Expert](https://publish-lohr.com/webpages/expert/): Fachliches Profil
+- [ISO/IEC 27001 Lead Auditor](https://www.credly.com/badges/f03eba0e-9280-4280-ac92-184b9fdb2175/public_url): Zertifikat von PECB, ein ISMS prüfen und ein Auditteam leiten
+- [ISO/IEC 27001 Lead Implementer](https://www.credly.com/badges/3a961c46-1003-49be-b9d5-96e20ae1d270/public_url): Zertifikat von PECB, ein ISMS planen, einführen und betreiben
+- Gamedesign studiert, als Softwareentwicklerin gearbeitet
 
-## Weiteres
+## Weitere Websites
 
-- [Blog](https://publish-lohr.com/webpages/blog/): Artikel und Neuigkeiten
-- [Freisassen e.V.](https://publish-lohr.com/webpages/verein/): Vereinsseite
+- [Lohr-Verlag](https://publish-lohr.com/): aktuelle Tätigkeit, Bücher und Veröffentlichungen
+- [Freisassen e.V.](https://freisassen.org/): gemeinnütziger Verein, Bettina Lohr ist stellvertretende Vorsitzende
 
-## Rechtliches
+## Kontakt und Rechtliches
 
-- [Impressum](https://publish-lohr.com/regulation/imprint/)
-- [Datenschutz](https://publish-lohr.com/regulation/privacy/)
-- [Cookie-Richtlinie](https://publish-lohr.com/regulation/cookies/)
-
-## Kontakt
-
-E-Mail: anfrage@weichware-lohr.de
+- E-Mail: anfrage@weichware-lohr.de
+- [Impressum und Datenschutz](https://weichware-lohr.de/regulation/imprint/)

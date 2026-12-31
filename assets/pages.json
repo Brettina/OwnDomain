@@ -56,94 +56,46 @@
     ]
   },
   
-  "consulting": {
-  "title": "Beratung",
-  "lead": "Projektmanagement und Unterstützung im Tagesgeschäft für Agenturen, Teams und kleine Organisationen: Verwaltung, Marketing und Vertrieb.",
+  "gamedesign": {
+  "title": "Gamedesign",
+  "lead": "Spielideen entwickeln und als kleine, spielbare Prototypen ausprobieren.",
   "pills": [
-    "Projektmanagement",
-    "Unterstützung für Agenturen",
-    "Verwaltung",
-    "Marketing",
-    "Vertrieb"
+    "Spielkonzepte",
+    "Prototypen",
+    "Spielerische Inhalte"
   ],
   "scopeNote": [
-    "Diese Seite beschreibt organisatorische Beratung und praktische Unterstützung. Sie ist keine Rechts-, Steuer- oder Finanzberatung.",
-    "Bei vertraulichen Themen, zum Beispiel Verträgen oder Personalfragen, beschreiben Sie Ihr Anliegen in der ersten Nachricht bitte nur allgemein. Danach vereinbaren wir einen geeigneten Weg."
+    "Beschreiben Sie Ihre Idee gern schon in der ersten Nachricht, ein paar Sätze reichen."
   ],
   "services": [
     {
-      "group": "Projekte und Umsetzung",
+      "group": "Konzept und Prototyp",
       "items": [
         {
-          "name": "Schlankes Projektmanagement",
-          "desc": "Ziele setzen, Umfang festlegen, regelmäßig abstimmen, Risiken im Blick behalten und Projekte ohne unnötige Bürokratie voranbringen."
+          "name": "Spielkonzept",
+          "desc": "Aus einer Idee wird ein Konzept: Ziel des Spiels, Regeln, Ablauf und Zielgruppe."
         },
         {
-          "name": "Unterstützung für Agenturen",
-          "desc": "Verlässliche Abläufe für Übergaben, Aufgabenbeschreibungen, Qualitätsprüfung und Kundenkommunikation."
+          "name": "Spielbarer Prototyp",
+          "desc": "Kleine Spiele und interaktive Entwürfe, mit denen sich eine Idee früh testen lässt."
         },
         {
-          "name": "Aufbau der Verwaltung",
-          "desc": "Vorlagen und Routinen für Rechnungsabläufe, Dokumentenstruktur, Dateiablage und Berichte."
-        }
-      ]
-    },
-    {
-      "group": "Marketing und Vertrieb",
-      "items": [
-        {
-          "name": "Unterstützung im Marketing",
-          "desc": "Kampagnen planen, Inhalte geordnet vorbereiten, Ergebnisse datenschutzbewusst auswerten und mit Checklisten umsetzen."
-        },
-        {
-          "name": "Unterstützung im Vertrieb",
-          "desc": "Angebote strukturieren, Präsentationen und Angebotsvorlagen erstellen, Erstgespräche vorbereiten und Abläufe an die Kundenverwaltung anpassen."
-        },
-        {
-          "name": "Abläufe und Werkzeuge aufräumen",
-          "desc": "Die Zahl der Programme verringern, einfache Arbeitsanweisungen festlegen und dafür sorgen, dass die Dokumentation zur tatsächlichen Arbeit passt."
+          "name": "Spielerische Elemente für Inhalte",
+          "desc": "Texte, Bücher und Lerninhalte um spielerische Elemente ergänzen."
         }
       ]
     }
   ],
   "hideStore": true,
-  "timeline": [
-    {
-      "year": "2025",
-      "title": "Handbuch für Arbeitsabläufe",
-      "desc": "Vorlagen und Routinen erstellt, die Projektstand und Zuständigkeiten sichtbar machen."
-    },
-    {
-      "year": "2024",
-      "title": "Abläufe einer Agentur stabilisiert",
-      "desc": "Nacharbeit verringert durch einheitliche Aufgabenbeschreibungen, Qualitätsprüfungen und Rückmeldungen der Kunden."
-    },
-    {
-      "year": "2023",
-      "title": "Vertriebsunterlagen überarbeitet",
-      "desc": "Einheitlichere Angebote und bessere Erstgespräche durch klarere Leitfäden und Struktur."
-    }
-  ],
+  "timeline": [],
   "contactTopicOptions": [
     [
-      "pm",
-      "Projektmanagement"
+      "concept",
+      "Spielkonzept"
     ],
     [
-      "agency",
-      "Unterstützung für Agenturen"
-    ],
-    [
-      "backoffice",
-      "Verwaltung"
-    ],
-    [
-      "marketing",
-      "Marketing"
-    ],
-    [
-      "sales",
-      "Vertrieb"
+      "prototype",
+      "Prototyp"
     ],
     [
       "other",

@@ -719,6 +719,7 @@ function roundRect(ctx, x, y, w, h, r) {
 
 
 function renderTimeline(timeline, target) {
+  if (!target) return;
   target.innerHTML = "";
   const ol = el("ol", { class: "timeline" });
   (timeline || []).forEach(t => {

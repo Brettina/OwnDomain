@@ -19,12 +19,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://publish-lohr.com/webpages/consulting/</loc>
-    <lastmod>2026-01-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://publish-lohr.com/webpages/blog/</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>weekly</changefreq>

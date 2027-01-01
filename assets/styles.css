@@ -312,14 +312,14 @@ p{ margin: 0 0 10px; color: var(--muted); }
 
 /* ===== Page themes (distinct vibes without duplicating layout) ===== */
 
-.page-gamedesign .page-hero{
+.page-software .page-hero{
   background: linear-gradient(135deg,
     color-mix(in srgb, var(--panel) 92%, rgba(255,255,255,.06)),
     color-mix(in srgb, var(--panel) 92%, rgba(255,255,255,.02)));
   border-color: color-mix(in srgb, var(--border) 70%, rgba(255,255,255,.08));
 }
 
-.page-gamedesign .pill-list li{
+.page-software .pill-list li{
   border-color: color-mix(in srgb, var(--border) 70%, rgba(255,255,255,.14));
   background: color-mix(in srgb, var(--panel) 94%, rgba(255,255,255,.04));
 }

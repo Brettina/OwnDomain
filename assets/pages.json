@@ -1,30 +1,30 @@
 {
-  "gamedesign": {
-  "title": "Gamedesign",
-  "lead": "Spielideen entwickeln und als kleine, spielbare Prototypen ausprobieren.",
+  "software": {
+  "title": "Sichere Software und Prototypen",
+  "lead": "Systeme von Anfang an sicher planen und Ideen früh als Prototyp ausprobieren.",
   "pills": [
-    "Spielkonzepte",
-    "Prototypen",
-    "Spielerische Inhalte"
+    "Systemarchitektur",
+    "Sichere Software",
+    "Prototypen"
   ],
   "scopeNote": [
     "Beschreiben Sie Ihre Idee gern schon in der ersten Nachricht, ein paar Sätze reichen."
   ],
   "services": [
     {
-      "group": "Konzept und Prototyp",
+      "group": "Planung und Prototyp",
       "items": [
         {
-          "name": "Spielkonzept",
-          "desc": "Aus einer Idee wird ein Konzept: Ziel des Spiels, Regeln, Ablauf und Zielgruppe."
+          "name": "Systemarchitektur",
+          "desc": "Festlegen, aus welchen Teilen ein System besteht und wie die Daten zwischen ihnen fließen."
         },
         {
-          "name": "Spielbarer Prototyp",
-          "desc": "Kleine Spiele und interaktive Entwürfe, mit denen sich eine Idee früh testen lässt."
+          "name": "Sichere Software",
+          "desc": "Sicherheit von Beginn an einplanen, zum Beispiel bei Zugriffsrechten und beim Umgang mit Daten."
         },
         {
-          "name": "Spielerische Elemente für Inhalte",
-          "desc": "Texte, Bücher und Lerninhalte um spielerische Elemente ergänzen."
+          "name": "Prototypen",
+          "desc": "Kleine, lauffähige Entwürfe, mit denen sich eine Idee früh testen lässt."
         }
       ]
     }
@@ -33,8 +33,8 @@
   "timeline": [],
   "contactTopicOptions": [
     [
-      "concept",
-      "Spielkonzept"
+      "architecture",
+      "Systemarchitektur"
     ],
     [
       "prototype",

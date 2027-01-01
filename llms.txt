@@ -1,12 +1,12 @@
 # Bettina Lohr, M. Sc — Weichware Lohr
 
-> Bettina Lohr ist Software-Dev-Freiberuflerin und Verlegerin des Lohr-Verlags (https://publish-lohr.com/). Zurzeit entstehen vor allem Bücher. Auf Anfragen ist sie neugierig. Schwerpunkte: ISO 27001 und Gamedesign.
+> Bettina Lohr ist Software-Dev-Freiberuflerin und Verlegerin des Lohr-Verlags (https://publish-lohr.com/). Zurzeit entstehen vor allem Bücher. Auf Anfragen ist sie neugierig. Schwerpunkte: ISO 27001 sowie sichere Software und Prototypen.
 
 ## Leistungen
 
 - [Leistungen](https://weichware-lohr.de/webpages/leistungen/): Überblick und Kontaktformular
 - [ISO 27001](https://weichware-lohr.de/webpages/expert/): Audits vorbereiten, Risiken und Nachweise ordnen, ein Informationssicherheits-Managementsystem (ISMS) an das Unternehmen anpassen
-- [Gamedesign](https://weichware-lohr.de/webpages/gamedesign/): Spielkonzepte, spielbare Prototypen und spielerische Elemente für Inhalte
+- [Sichere Software und Prototypen](https://weichware-lohr.de/webpages/software/): Systemarchitektur planen, Sicherheit von Beginn an berücksichtigen, Ideen als Prototyp testen
 - [Webshop](https://publish-lohr.com/webpages/webshop/): Angebotene Produkte
 
 ## Qualifikation

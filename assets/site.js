@@ -195,6 +195,7 @@ function el(tag, attrs = {}, children = []) {
 }
 
 function renderPills(pills, target) {
+  if (!target) return;
   target.innerHTML = "";
   const ul = el("ul", { class: "pill-list", "aria-label": "Key areas" });
   (pills || []).forEach(p => ul.appendChild(el("li", { text: p })));
@@ -202,6 +203,7 @@ function renderPills(pills, target) {
 }
 
 function renderServices(services, target) {
+  if (!target) return;
   target.innerHTML = "";
 
   // Use <details> to keep the page shorter/readable

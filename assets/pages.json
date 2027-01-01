@@ -1,33 +1,9 @@
 {
-  "software": {
-  "title": "Sichere Software und Prototypen",
-  "lead": "Systeme von Anfang an sicher planen und Ideen früh als Prototyp ausprobieren.",
-  "pills": [
-    "Systemarchitektur",
-    "Sichere Software",
-    "Prototypen"
-  ],
+  "systemarchitektur": {
+  "title": "System\u00adarchitektur",
+  "lead": "Beim Planen von Systemen denke ich organisatorische und kulturelle Aspekte mit.",
   "scopeNote": [
     "Beschreiben Sie Ihre Idee gern schon in der ersten Nachricht, ein paar Sätze reichen."
-  ],
-  "services": [
-    {
-      "group": "Planung und Prototyp",
-      "items": [
-        {
-          "name": "Systemarchitektur",
-          "desc": "Festlegen, aus welchen Teilen ein System besteht und wie die Daten zwischen ihnen fließen."
-        },
-        {
-          "name": "Sichere Software",
-          "desc": "Sicherheit von Beginn an einplanen, zum Beispiel bei Zugriffsrechten und beim Umgang mit Daten."
-        },
-        {
-          "name": "Prototypen",
-          "desc": "Kleine, lauffähige Entwürfe, mit denen sich eine Idee früh testen lässt."
-        }
-      ]
-    }
   ],
   "hideStore": true,
   "timeline": [],
@@ -35,10 +11,6 @@
     [
       "architecture",
       "Systemarchitektur"
-    ],
-    [
-      "prototype",
-      "Prototyp"
     ],
     [
       "other",
@@ -88,7 +60,7 @@
     {
       "year": "2026",
       "title": "Zertifizierung von HW nach ISO 27001",
-      "desc": "Erfolgreich durchgeführt und beim ersten Mal bestanden. Das ISMS dafür habe ich allein aufgebaut und an den Unternehmenskontext angepasst."
+      "desc": "Ich habe das ISMS eingeführt und an das Unternehmen angepasst. Die Zertifizierung hat es beim ersten Mal bestanden."
     }
   ],
   "contactTopicOptions": [

@@ -58,7 +58,7 @@
 }
 ,
 "expert": {
-  "title": "Experte: ISO 27001",
+  "title": "Beratung: ISO 27001",
   "lead": "Audits zur Informationssicherheit: methodisch und auf Nachweise gestützt.",
   "pills": [
     "ISO/IEC 27001",
@@ -88,7 +88,7 @@
     {
       "year": "2026",
       "title": "Zertifizierung von HW nach ISO 27001",
-      "desc": "Erfolgreich durchgeführt und beim ersten Mal bestanden. Das ISMS dafür habe ich selbst aufgebaut und an den Unternehmenskontext angepasst."
+      "desc": "Erfolgreich durchgeführt und beim ersten Mal bestanden. Das ISMS dafür habe ich allein aufgebaut und an den Unternehmenskontext angepasst."
     }
   ],
   "contactTopicOptions": [
